@@ -28,7 +28,7 @@ The dashboard provides insights into sales performance, profitability, regional 
 `Executive_Sales_Profit_Dashboard.pbix`
 
 ## Internship
-Completed as part of the Datheon Remote Data Analytics & Power BI Internship.
+Created as part of the Datheon Remote Data Analytics & Power BI Internship.
 
 ## Author
 Khushboo Raj
